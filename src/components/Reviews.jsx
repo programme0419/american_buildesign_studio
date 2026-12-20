@@ -9,7 +9,6 @@ function ReviewCard({ review, copy }) {
     <article className="review-card" aria-hidden={copy || undefined}>
       <div className="review-topic">{review.topic}</div>
       <p className="review-copy">{review.text}</p>
-      <div className="review-author">{review.author || "Sample feedback · Not a real testimonial"}</div>
     </article>
   );
 }

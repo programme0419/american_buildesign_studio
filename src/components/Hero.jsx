@@ -29,7 +29,6 @@ export default function Hero() {
             width="1600"
             height="900"
           />
-          <span className="image-label">Conceptual architectural visualization</span>
         </div>
       </div>
       <div className="hero-strip">
